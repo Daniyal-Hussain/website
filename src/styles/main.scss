@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --lux-green: #00564b;
+  --lux-gold: #d8a320;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #1d2327;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+}
+
+.topbar, .footer { background: #101418; }
+.hero-section {
+  min-height: 45vh;
+  background: linear-gradient(rgba(0, 32, 28, 0.7), rgba(0, 32, 28, 0.7)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1920&auto=format&fit=crop') center/cover;
+}
+
+.btn-warning, .bg-warning { background-color: var(--lux-gold) !important; border-color: var(--lux-gold) !important; }
+.navbar.bg-success { background-color: var(--lux-green) !important; }
